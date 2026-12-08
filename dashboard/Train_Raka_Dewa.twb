@@ -1,0 +1,3259 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0708.1337                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='4f6204e1451e01da5c55b07c100606d48ccf47a1c739a2792cd05c43dbca6042' _.fcp.WorkbookFingerprinting.true...creator-author-id='579232968a899ece91b02c3f7f9615fe51c2f8b7bef5aacf1d9486175778b5a0' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='579232968a899ece91b02c3f7f9615fe51c2f8b7bef5aacf1d9486175778b5a0' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='579232968a899ece91b02c3f7f9615fe51c2f8b7bef5aacf1d9486175778b5a0' original-version='18.1' source-build='2026.2.1 (20262.26.0708.1337)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <repository-location id='Train_Raka_Dewa' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Sheet1 (train_bersih)' inline='true' name='federated.0y00oo51wmb3ax11k9hxu01896ir' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='train_bersih' name='excel-direct.09fxf3i17fha9919i5evr0cvch21'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/rakad/Pyton/November/train_bersih.xlsx' interpretationMode='0' password='' server='' validate='no' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.09fxf3i17fha9919i5evr0cvch21' name='Sheet1' table='[Sheet1$]' type='table'>
+          <columns gridOrigin='A1:AG10001:no:A1:AG10001:0' header='yes' outcome='6'>
+            <column datatype='string' name='hotel' ordinal='0' />
+            <column datatype='integer' name='is_canceled' ordinal='1' />
+            <column datatype='integer' name='lead_time' ordinal='2' />
+            <column datatype='integer' name='arrival_date_year' ordinal='3' />
+            <column datatype='string' name='arrival_date_month' ordinal='4' />
+            <column datatype='integer' name='arrival_date_week_number' ordinal='5' />
+            <column datatype='integer' name='arrival_date_day_of_month' ordinal='6' />
+            <column datatype='integer' name='stays_in_weekend_nights' ordinal='7' />
+            <column datatype='integer' name='stays_in_week_nights' ordinal='8' />
+            <column datatype='integer' name='adults' ordinal='9' />
+            <column datatype='integer' name='children' ordinal='10' />
+            <column datatype='integer' name='babies' ordinal='11' />
+            <column datatype='string' name='meal' ordinal='12' />
+            <column datatype='string' name='country' ordinal='13' />
+            <column datatype='string' name='market_segment' ordinal='14' />
+            <column datatype='string' name='distribution_channel' ordinal='15' />
+            <column datatype='integer' name='is_repeated_guest' ordinal='16' />
+            <column datatype='integer' name='previous_cancellations' ordinal='17' />
+            <column datatype='integer' name='previous_bookings_not_canceled' ordinal='18' />
+            <column datatype='string' name='reserved_room_type' ordinal='19' />
+            <column datatype='string' name='assigned_room_type' ordinal='20' />
+            <column datatype='integer' name='booking_changes' ordinal='21' />
+            <column datatype='string' name='deposit_type' ordinal='22' />
+            <column datatype='integer' name='agent' ordinal='23' />
+            <column datatype='integer' name='company' ordinal='24' />
+            <column datatype='integer' name='days_in_waiting_list' ordinal='25' />
+            <column datatype='string' name='customer_type' ordinal='26' />
+            <column datatype='real' name='adr' ordinal='27' />
+            <column datatype='integer' name='required_car_parking_spaces' ordinal='28' />
+            <column datatype='integer' name='total_of_special_requests' ordinal='29' />
+            <column datatype='string' name='reservation_status' ordinal='30' />
+            <column datatype='date' name='reservation_status_date' ordinal='31' />
+            <column datatype='integer' name='bookingID' ordinal='32' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>2</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:AH10001:no:A1:AH2147483647:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[F1]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>F1</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hotel</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[hotel]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>hotel</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_canceled</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[is_canceled]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>is_canceled</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>lead_time</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[lead_time]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>lead_time</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>arrival_date_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[arrival_date_year]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>arrival_date_year</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>arrival_date_month</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[arrival_date_month]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>arrival_date_month</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>arrival_date_week_number</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[arrival_date_week_number]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>arrival_date_week_number</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>arrival_date_day_of_month</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[arrival_date_day_of_month]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>arrival_date_day_of_month</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stays_in_weekend_nights</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[stays_in_weekend_nights]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>stays_in_weekend_nights</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stays_in_week_nights</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[stays_in_week_nights]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>stays_in_week_nights</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>adults</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[adults]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>adults</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>children</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[children]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>children</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>babies</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[babies]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>babies</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>meal</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[meal]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>meal</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>country</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[country]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>country</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>market_segment</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[market_segment]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>market_segment</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>distribution_channel</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[distribution_channel]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>distribution_channel</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_repeated_guest</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[is_repeated_guest]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>is_repeated_guest</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>previous_cancellations</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[previous_cancellations]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>previous_cancellations</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>previous_bookings_not_canceled</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[previous_bookings_not_canceled]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>previous_bookings_not_canceled</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>reserved_room_type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[reserved_room_type]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>reserved_room_type</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>assigned_room_type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[assigned_room_type]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>assigned_room_type</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>booking_changes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[booking_changes]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>booking_changes</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>deposit_type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[deposit_type]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>deposit_type</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>agent</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[agent]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>agent</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>company</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[company]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>company</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>days_in_waiting_list</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[days_in_waiting_list]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>days_in_waiting_list</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[customer_type]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>customer_type</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>adr</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[adr]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>adr</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>required_car_parking_spaces</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[required_car_parking_spaces]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>required_car_parking_spaces</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_of_special_requests</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_of_special_requests]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>total_of_special_requests</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>reservation_status</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[reservation_status]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>reservation_status</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>reservation_status_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[reservation_status_date]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>reservation_status_date</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>bookingID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[bookingID]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>bookingID</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Sheet1' datatype='table' name='[__tableau_internal_object_id__].[Sheet1_BF917477E1204543A357CA3DE73970E9]' role='measure' type='quantitative' />
+      <column caption='Adr' datatype='real' name='[adr]' role='measure' type='quantitative' />
+      <column caption='Adults' datatype='integer' name='[adults]' role='measure' type='quantitative' />
+      <column caption='Agent' datatype='integer' name='[agent]' role='measure' type='quantitative' />
+      <column caption='Arrival Date Day Of Month' datatype='integer' name='[arrival_date_day_of_month]' role='dimension' type='quantitative' />
+      <column caption='Arrival Date Month' datatype='string' name='[arrival_date_month]' role='dimension' type='nominal' />
+      <column caption='Arrival Date Week Number' datatype='integer' name='[arrival_date_week_number]' role='dimension' type='ordinal' />
+      <column caption='Arrival Date Year' datatype='integer' name='[arrival_date_year]' role='dimension' type='quantitative' />
+      <column caption='Assigned Room Type' datatype='string' name='[assigned_room_type]' role='dimension' type='nominal' />
+      <column caption='Babies' datatype='integer' name='[babies]' role='measure' type='quantitative' />
+      <column caption='Booking ID' datatype='integer' name='[bookingID]' role='dimension' type='ordinal' />
+      <column caption='Booking Changes' datatype='integer' name='[booking_changes]' role='measure' type='quantitative' />
+      <column caption='Children' datatype='integer' name='[children]' role='measure' type='quantitative' />
+      <column caption='Company' datatype='integer' name='[company]' role='measure' type='quantitative' />
+      <column caption='Country' datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Customer Type' datatype='string' name='[customer_type]' role='dimension' type='nominal' />
+      <column caption='Days In Waiting List' datatype='integer' name='[days_in_waiting_list]' role='measure' type='quantitative' />
+      <column caption='Deposit Type' datatype='string' name='[deposit_type]' role='dimension' type='nominal' />
+      <column caption='Distribution Channel' datatype='string' name='[distribution_channel]' role='dimension' type='nominal' />
+      <column caption='Hotel' datatype='string' name='[hotel]' role='dimension' type='nominal' />
+      <column caption='Is Canceled' datatype='integer' name='[is_canceled]' role='measure' type='quantitative' />
+      <column caption='Is Repeated Guest' datatype='integer' name='[is_repeated_guest]' role='measure' type='quantitative' />
+      <column caption='Lead Time' datatype='integer' name='[lead_time]' role='measure' type='quantitative' />
+      <column caption='Market Segment' datatype='string' name='[market_segment]' role='dimension' type='nominal' />
+      <column caption='Meal' datatype='string' name='[meal]' role='dimension' type='nominal' />
+      <column caption='Previous Bookings Not Canceled' datatype='integer' name='[previous_bookings_not_canceled]' role='measure' type='quantitative' />
+      <column caption='Previous Cancellations' datatype='integer' name='[previous_cancellations]' role='measure' type='quantitative' />
+      <column caption='Required Car Parking Spaces' datatype='integer' name='[required_car_parking_spaces]' role='measure' type='quantitative' />
+      <column caption='Reservation Status' datatype='string' name='[reservation_status]' role='dimension' type='nominal' />
+      <column caption='Reservation Status Date' datatype='date' name='[reservation_status_date]' role='dimension' type='ordinal' />
+      <column caption='Reserved Room Type' datatype='string' name='[reserved_room_type]' role='dimension' type='nominal' />
+      <column caption='Stays In Week Nights' datatype='integer' name='[stays_in_week_nights]' role='measure' type='quantitative' />
+      <column caption='Stays In Weekend Nights' datatype='integer' name='[stays_in_weekend_nights]' role='measure' type='quantitative' />
+      <column caption='Total Of Special Requests' datatype='integer' name='[total_of_special_requests]' role='measure' type='quantitative' />
+      <column-instance column='[market_segment]' derivation='None' name='[none:market_segment:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/rakad/AppData/Local/Temp/TableauTemp/#TableauTemp_0xvvgls0wms0z81f3lr5q01wdrhg.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/08/2026 09:28:44 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>F1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[F1]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>F1</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>83293</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>hotel</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[hotel]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>hotel</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_canceled</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[is_canceled]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_canceled</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>lead_time</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[lead_time]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>lead_time</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1004</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>arrival_date_year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[arrival_date_year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>arrival_date_year</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>arrival_date_month</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[arrival_date_month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>arrival_date_month</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>arrival_date_week_number</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[arrival_date_week_number]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>arrival_date_week_number</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>53</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>arrival_date_day_of_month</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[arrival_date_day_of_month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>arrival_date_day_of_month</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>31</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>stays_in_weekend_nights</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[stays_in_weekend_nights]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>stays_in_weekend_nights</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>stays_in_week_nights</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[stays_in_week_nights]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>stays_in_week_nights</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>30</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>adults</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[adults]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>adults</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>children</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[children]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>children</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>babies</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[babies]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>babies</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>meal</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[meal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>meal</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>country</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>190</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>market_segment</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[market_segment]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>market_segment</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>distribution_channel</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[distribution_channel]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>distribution_channel</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_repeated_guest</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[is_repeated_guest]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_repeated_guest</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>previous_cancellations</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[previous_cancellations]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>previous_cancellations</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>111</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>previous_bookings_not_canceled</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[previous_bookings_not_canceled]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>previous_bookings_not_canceled</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>reserved_room_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[reserved_room_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>reserved_room_type</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>assigned_room_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[assigned_room_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>assigned_room_type</remote-alias>
+              <ordinal>21</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>booking_changes</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[booking_changes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>booking_changes</remote-alias>
+              <ordinal>22</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>15</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>deposit_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[deposit_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>deposit_type</remote-alias>
+              <ordinal>23</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>agent</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[agent]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>agent</remote-alias>
+              <ordinal>24</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>500</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>company</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[company]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>company</remote-alias>
+              <ordinal>25</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>746</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>days_in_waiting_list</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[days_in_waiting_list]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>days_in_waiting_list</remote-alias>
+              <ordinal>26</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>107</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>customer_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[customer_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>customer_type</remote-alias>
+              <ordinal>27</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>adr</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[adr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>adr</remote-alias>
+              <ordinal>28</ordinal>
+              <family>Sheet1</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>550</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>required_car_parking_spaces</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[required_car_parking_spaces]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>required_car_parking_spaces</remote-alias>
+              <ordinal>29</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_of_special_requests</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_of_special_requests]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_of_special_requests</remote-alias>
+              <ordinal>30</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>reservation_status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[reservation_status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>reservation_status</remote-alias>
+              <ordinal>31</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>reservation_status_date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[reservation_status_date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>reservation_status_date</remote-alias>
+              <ordinal>32</ordinal>
+              <family>Sheet1</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>2682</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>bookingID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[bookingID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>bookingID</remote-alias>
+              <ordinal>33</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>83293</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_BF917477E1204543A357CA3DE73970E9]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:market_segment:nk]' type='palette'>
+            <map to='#b84b23'>
+              <bucket>&quot;Undefined&quot;</bucket>
+            </map>
+            <map to='#c14f22'>
+              <bucket>&quot;Online TA&quot;</bucket>
+            </map>
+            <map to='#db5e20'>
+              <bucket>&quot;Offline TA/TO&quot;</bucket>
+            </map>
+            <map to='#e36420'>
+              <bucket>&quot;Groups&quot;</bucket>
+            </map>
+            <map to='#f07e27'>
+              <bucket>&quot;Direct&quot;</bucket>
+            </map>
+            <map to='#f2882d'>
+              <bucket>&quot;Corporate&quot;</bucket>
+            </map>
+            <map to='#f5a645'>
+              <bucket>&quot;Complementary&quot;</bucket>
+            </map>
+            <map to='#ffc685'>
+              <bucket>&quot;Aviation&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Indonesia&quot;' />
+      </semantic-values>
+      <field-sort-info field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='hotel' />
+        <field-sort-custom-order field='is_canceled' />
+        <field-sort-custom-order field='lead_time' />
+        <field-sort-custom-order field='arrival_date_year' />
+        <field-sort-custom-order field='arrival_date_month' />
+        <field-sort-custom-order field='arrival_date_week_number' />
+        <field-sort-custom-order field='arrival_date_day_of_month' />
+        <field-sort-custom-order field='stays_in_weekend_nights' />
+        <field-sort-custom-order field='stays_in_week_nights' />
+        <field-sort-custom-order field='adults' />
+        <field-sort-custom-order field='children' />
+        <field-sort-custom-order field='babies' />
+        <field-sort-custom-order field='meal' />
+        <field-sort-custom-order field='country' />
+        <field-sort-custom-order field='market_segment' />
+        <field-sort-custom-order field='distribution_channel' />
+        <field-sort-custom-order field='is_repeated_guest' />
+        <field-sort-custom-order field='previous_cancellations' />
+        <field-sort-custom-order field='previous_bookings_not_canceled' />
+        <field-sort-custom-order field='reserved_room_type' />
+        <field-sort-custom-order field='assigned_room_type' />
+        <field-sort-custom-order field='booking_changes' />
+        <field-sort-custom-order field='deposit_type' />
+        <field-sort-custom-order field='agent' />
+        <field-sort-custom-order field='company' />
+        <field-sort-custom-order field='days_in_waiting_list' />
+        <field-sort-custom-order field='customer_type' />
+        <field-sort-custom-order field='adr' />
+        <field-sort-custom-order field='required_car_parking_spaces' />
+        <field-sort-custom-order field='total_of_special_requests' />
+        <field-sort-custom-order field='reservation_status' />
+        <field-sort-custom-order field='Calculation_0531895134842881' />
+        <field-sort-custom-order field='Calculation_0531895134490624' />
+        <field-sort-custom-order field='reservation_status_date' />
+        <field-sort-custom-order field='bookingID' />
+        <field-sort-custom-order field='Geometry (generated)' />
+        <field-sort-custom-order field='Latitude (generated)' />
+        <field-sort-custom-order field='Longitude (generated)' />
+        <field-sort-custom-order field=':Measure Names' />
+        <field-sort-custom-order field='Multiple Values' />
+      </field-sort-info>
+      <object-graph>
+        <objects>
+          <object caption='Sheet1' id='Sheet1_BF917477E1204543A357CA3DE73970E9'>
+            <properties context=''>
+              <relation connection='excel-direct.09fxf3i17fha9919i5evr0cvch21' name='Sheet1' table='[Sheet1$]' type='table'>
+                <columns gridOrigin='A1:AG10001:no:A1:AG10001:0' header='yes' outcome='6'>
+                  <column datatype='string' name='hotel' ordinal='0' />
+                  <column datatype='integer' name='is_canceled' ordinal='1' />
+                  <column datatype='integer' name='lead_time' ordinal='2' />
+                  <column datatype='integer' name='arrival_date_year' ordinal='3' />
+                  <column datatype='string' name='arrival_date_month' ordinal='4' />
+                  <column datatype='integer' name='arrival_date_week_number' ordinal='5' />
+                  <column datatype='integer' name='arrival_date_day_of_month' ordinal='6' />
+                  <column datatype='integer' name='stays_in_weekend_nights' ordinal='7' />
+                  <column datatype='integer' name='stays_in_week_nights' ordinal='8' />
+                  <column datatype='integer' name='adults' ordinal='9' />
+                  <column datatype='integer' name='children' ordinal='10' />
+                  <column datatype='integer' name='babies' ordinal='11' />
+                  <column datatype='string' name='meal' ordinal='12' />
+                  <column datatype='string' name='country' ordinal='13' />
+                  <column datatype='string' name='market_segment' ordinal='14' />
+                  <column datatype='string' name='distribution_channel' ordinal='15' />
+                  <column datatype='integer' name='is_repeated_guest' ordinal='16' />
+                  <column datatype='integer' name='previous_cancellations' ordinal='17' />
+                  <column datatype='integer' name='previous_bookings_not_canceled' ordinal='18' />
+                  <column datatype='string' name='reserved_room_type' ordinal='19' />
+                  <column datatype='string' name='assigned_room_type' ordinal='20' />
+                  <column datatype='integer' name='booking_changes' ordinal='21' />
+                  <column datatype='string' name='deposit_type' ordinal='22' />
+                  <column datatype='integer' name='agent' ordinal='23' />
+                  <column datatype='integer' name='company' ordinal='24' />
+                  <column datatype='integer' name='days_in_waiting_list' ordinal='25' />
+                  <column datatype='string' name='customer_type' ordinal='26' />
+                  <column datatype='real' name='adr' ordinal='27' />
+                  <column datatype='integer' name='required_car_parking_spaces' ordinal='28' />
+                  <column datatype='integer' name='total_of_special_requests' ordinal='29' />
+                  <column datatype='string' name='reservation_status' ordinal='30' />
+                  <column datatype='date' name='reservation_status_date' ordinal='31' />
+                  <column datatype='integer' name='bookingID' ordinal='32' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.0y00oo51wmb3ax11k9hxu01896ir'>
+      <datasources>
+        <datasource caption='Sheet1 (train_bersih)' name='federated.0y00oo51wmb3ax11k9hxu01896ir' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0y00oo51wmb3ax11k9hxu01896ir'>
+        <column-instance column='[reservation_status_date]' derivation='Month' name='[mn:reservation_status_date:ok]' pivot='key' type='ordinal' />
+        <column caption='Reservation Status Date' datatype='date' name='[reservation_status_date]' role='dimension' type='ordinal' />
+        <column-instance column='[reservation_status_date]' derivation='Year' name='[yr:reservation_status_date:ok]' pivot='key' type='ordinal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]'>
+        <groupfilter function='level-members' level='[mn:reservation_status_date:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='categorical' column='[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[yr:reservation_status_date:ok]' member='2017' />
+          <groupfilter function='member' level='[yr:reservation_status_date:ok]' member='2018' />
+          <groupfilter function='member' level='[yr:reservation_status_date:ok]' member='2019' />
+        </groupfilter>
+      </filter>
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name='Card1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='10'>Pelanggan</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (train_bersih)' name='federated.0y00oo51wmb3ax11k9hxu01896ir' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y00oo51wmb3ax11k9hxu01896ir'>
+            <column caption='Booking ID' datatype='integer' name='[bookingID]' role='dimension' type='ordinal' />
+            <column-instance column='[bookingID]' derivation='CountD' name='[ctd:bookingID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[reservation_status_date]' derivation='Month' name='[mn:reservation_status_date:ok]' pivot='key' type='ordinal' />
+            <column caption='Reservation Status Date' datatype='date' name='[reservation_status_date]' role='dimension' type='ordinal' />
+            <column-instance column='[reservation_status_date]' derivation='Year' name='[yr:reservation_status_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</column>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='top' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{88ED6D6C-C018-4B1D-A017-9154A677825E}' />
+    </worksheet>
+    <worksheet name='Card2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='10'>Batal Pesanan</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (train_bersih)' name='federated.0y00oo51wmb3ax11k9hxu01896ir' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y00oo51wmb3ax11k9hxu01896ir'>
+            <column caption='Is Canceled' datatype='integer' name='[is_canceled]' role='measure' type='quantitative' />
+            <column-instance column='[reservation_status_date]' derivation='Month' name='[mn:reservation_status_date:ok]' pivot='key' type='ordinal' />
+            <column caption='Reservation Status Date' datatype='date' name='[reservation_status_date]' role='dimension' type='ordinal' />
+            <column-instance column='[is_canceled]' derivation='Sum' name='[sum:is_canceled:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[reservation_status_date]' derivation='Year' name='[yr:reservation_status_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</column>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y00oo51wmb3ax11k9hxu01896ir].[sum:is_canceled:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='top' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{CAF6A94E-F040-4742-AE45-F10B1899BDB3}' />
+    </worksheet>
+    <worksheet name='Card2 (2)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='10'>Penumpang Dewasa</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (train_bersih)' name='federated.0y00oo51wmb3ax11k9hxu01896ir' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y00oo51wmb3ax11k9hxu01896ir'>
+            <column caption='Adults' datatype='integer' name='[adults]' role='measure' type='quantitative' />
+            <column-instance column='[reservation_status_date]' derivation='Month' name='[mn:reservation_status_date:ok]' pivot='key' type='ordinal' />
+            <column caption='Reservation Status Date' datatype='date' name='[reservation_status_date]' role='dimension' type='ordinal' />
+            <column-instance column='[adults]' derivation='Sum' name='[sum:adults:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[reservation_status_date]' derivation='Year' name='[yr:reservation_status_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</column>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y00oo51wmb3ax11k9hxu01896ir].[sum:adults:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='top' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{345F6BD5-ECA5-4A63-BE2F-12CA68F37C56}' />
+    </worksheet>
+    <worksheet name='Card2 (3)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='10'>Penumpang Balita</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (train_bersih)' name='federated.0y00oo51wmb3ax11k9hxu01896ir' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y00oo51wmb3ax11k9hxu01896ir'>
+            <column caption='Babies' datatype='integer' name='[babies]' role='measure' type='quantitative' />
+            <column-instance column='[reservation_status_date]' derivation='Month' name='[mn:reservation_status_date:ok]' pivot='key' type='ordinal' />
+            <column caption='Reservation Status Date' datatype='date' name='[reservation_status_date]' role='dimension' type='ordinal' />
+            <column-instance column='[babies]' derivation='Sum' name='[sum:babies:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[reservation_status_date]' derivation='Year' name='[yr:reservation_status_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</column>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y00oo51wmb3ax11k9hxu01896ir].[sum:babies:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='top' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{BF9D0886-295F-4B01-A305-C33747852CE5}' />
+    </worksheet>
+    <worksheet name='Card2 (4)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='10'>Penumpang Anak-anak</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (train_bersih)' name='federated.0y00oo51wmb3ax11k9hxu01896ir' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y00oo51wmb3ax11k9hxu01896ir'>
+            <column caption='Children' datatype='integer' name='[children]' role='measure' type='quantitative' />
+            <column-instance column='[reservation_status_date]' derivation='Month' name='[mn:reservation_status_date:ok]' pivot='key' type='ordinal' />
+            <column caption='Reservation Status Date' datatype='date' name='[reservation_status_date]' role='dimension' type='ordinal' />
+            <column-instance column='[children]' derivation='Sum' name='[sum:children:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[reservation_status_date]' derivation='Year' name='[yr:reservation_status_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</column>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y00oo51wmb3ax11k9hxu01896ir].[sum:children:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='top' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{A85C48A0-534A-4109-8D40-40BEA423A70B}' />
+    </worksheet>
+    <worksheet name='Line1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontsize='10'>Jumlah Penumpang setiap Tahun dan Bulan</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (train_bersih)' name='federated.0y00oo51wmb3ax11k9hxu01896ir' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y00oo51wmb3ax11k9hxu01896ir'>
+            <column caption='Booking ID' datatype='integer' name='[bookingID]' role='dimension' type='ordinal' />
+            <column-instance column='[bookingID]' derivation='CountD' name='[ctd:bookingID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[reservation_status_date]' derivation='Month' name='[mn:reservation_status_date:ok]' pivot='key' type='ordinal' />
+            <column caption='Reservation Status Date' datatype='date' name='[reservation_status_date]' role='dimension' type='ordinal' />
+            <column-instance column='[reservation_status_date]' derivation='Month-Trunc' name='[tmn:reservation_status_date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[reservation_status_date]' derivation='Year' name='[yr:reservation_status_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0y00oo51wmb3ax11k9hxu01896ir].[tmn:reservation_status_date:qk]' included-values='in-range' />
+          <slices>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</column>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]</column>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[tmn:reservation_status_date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]' scope='rows' value='Jumlah Pelanggan' />
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='title' field='[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]' value='Tahun'>
+              <formatted-text>
+                <run>Tahun</run>
+              </formatted-text>
+            </format>
+            <format attr='title' field='[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]' value='Bulan'>
+              <formatted-text>
+                <run>Bulan</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#decca0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]</rows>
+        <cols>[federated.0y00oo51wmb3ax11k9hxu01896ir].[tmn:reservation_status_date:qk]</cols>
+      </table>
+      <simple-id uuid='{F9C93E34-97A7-4773-A1F6-287D5F141142}' />
+    </worksheet>
+    <worksheet name='Line1 (2)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontsize='10'>Jumlah Pelanggan pada Tipe Ruangan</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (train_bersih)' name='federated.0y00oo51wmb3ax11k9hxu01896ir' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y00oo51wmb3ax11k9hxu01896ir'>
+            <column caption='Booking ID' datatype='integer' name='[bookingID]' role='dimension' type='ordinal' />
+            <column-instance column='[bookingID]' derivation='CountD' name='[ctd:bookingID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[reservation_status_date]' derivation='Month' name='[mn:reservation_status_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[reserved_room_type]' derivation='None' name='[none:reserved_room_type:nk]' pivot='key' type='nominal' />
+            <column caption='Reservation Status Date' datatype='date' name='[reservation_status_date]' role='dimension' type='ordinal' />
+            <column caption='Reserved Room Type' datatype='string' name='[reserved_room_type]' role='dimension' type='nominal' />
+            <column-instance column='[reservation_status_date]' derivation='Year' name='[yr:reservation_status_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</column>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]' scope='rows' value='Jumlah Pelanggan' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='size-bar' field='[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]' field-type='quantitative' max-size='1' min-size='0.005' type='centersize' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#decca0' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]</rows>
+        <cols>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:reserved_room_type:nk]</cols>
+      </table>
+      <simple-id uuid='{FC4DDDED-F15E-425D-A08E-16D0A4D5ADFF}' />
+    </worksheet>
+    <worksheet name='Line1 (3)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontsize='10'>Jumlah Pelanggan pada Tipe Makanan</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (train_bersih)' name='federated.0y00oo51wmb3ax11k9hxu01896ir' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y00oo51wmb3ax11k9hxu01896ir'>
+            <column caption='Booking ID' datatype='integer' name='[bookingID]' role='dimension' type='ordinal' />
+            <column-instance column='[bookingID]' derivation='CountD' name='[ctd:bookingID:qk]' pivot='key' type='quantitative' />
+            <column caption='Meal' datatype='string' name='[meal]' role='dimension' type='nominal' />
+            <column-instance column='[reservation_status_date]' derivation='Month' name='[mn:reservation_status_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[meal]' derivation='None' name='[none:meal:nk]' pivot='key' type='nominal' />
+            <column caption='Reservation Status Date' datatype='date' name='[reservation_status_date]' role='dimension' type='ordinal' />
+            <column-instance column='[reservation_status_date]' derivation='Year' name='[yr:reservation_status_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</column>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]' scope='rows' value='Jumlah Pelanggan' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#decca0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]</rows>
+        <cols>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:meal:nk]</cols>
+      </table>
+      <simple-id uuid='{B62F347C-483F-4A92-9A0B-89F9048F8907}' />
+    </worksheet>
+    <worksheet name='Line1 (4)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontsize='10'>Jumlah Pelanggan pada Segmen pasar</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (train_bersih)' name='federated.0y00oo51wmb3ax11k9hxu01896ir' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y00oo51wmb3ax11k9hxu01896ir'>
+            <column caption='Booking ID' datatype='integer' name='[bookingID]' role='dimension' type='ordinal' />
+            <column-instance column='[bookingID]' derivation='CountD' name='[ctd:bookingID:qk]' pivot='key' type='quantitative' />
+            <column caption='Market Segment' datatype='string' name='[market_segment]' role='dimension' type='nominal' />
+            <column-instance column='[reservation_status_date]' derivation='Month' name='[mn:reservation_status_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[market_segment]' derivation='None' name='[none:market_segment:nk]' pivot='key' type='nominal' />
+            <column caption='Reservation Status Date' datatype='date' name='[reservation_status_date]' role='dimension' type='ordinal' />
+            <column-instance column='[reservation_status_date]' derivation='Year' name='[yr:reservation_status_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</column>
+            <column>[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='color' value='#000000' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='size-bar' field='[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]' field-type='quantitative' max-size='1' min-size='0.005' type='centersize' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y00oo51wmb3ax11k9hxu01896ir].[ctd:bookingID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:market_segment:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{F09E8844-DBAD-420E-9126-7BD314208A33}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='Sheet1 (train_bersih)' name='federated.0y00oo51wmb3ax11k9hxu01896ir' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0y00oo51wmb3ax11k9hxu01896ir'>
+        <column-instance column='[reservation_status_date]' derivation='Month' name='[mn:reservation_status_date:ok]' pivot='key' type='ordinal' />
+        <column caption='Reservation Status Date' datatype='date' name='[reservation_status_date]' role='dimension' type='ordinal' />
+        <column-instance column='[reservation_status_date]' derivation='Year' name='[yr:reservation_status_date:ok]' pivot='key' type='ordinal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98120' id='22' param='horz' type-v2='layout-flow' w='89378' x='10139' y='940'>
+            <zone h='98120' id='20' param='horz' type-v2='layout-flow' w='89378' x='10139' y='940'>
+              <zone h='98120' id='18' param='horz' type-v2='layout-flow' w='89378' x='10139' y='940'>
+                <zone h='98120' id='13' param='horz' type-v2='layout-flow' w='89378' x='10139' y='940'>
+                  <zone h='98120' id='11' type-v2='layout-basic' w='89378' x='10139' y='940'>
+                    <zone h='9518' id='3' name='Card1' w='17153' x='10139' y='8813'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='1' />
+                        <format attr='margin' value='4' />
+                        <format attr='background-color' value='#ffffff' />
+                      </zone-style>
+                    </zone>
+                    <zone h='9518' id='5' name='Card2 (3)' w='14545' x='84972' y='8813'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='1' />
+                        <format attr='margin' value='4' />
+                        <format attr='background-color' value='#ffffff' />
+                      </zone-style>
+                    </zone>
+                    <zone h='9518' id='6' name='Card2' w='17542' x='27292' y='8813'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='1' />
+                        <format attr='margin' value='4' />
+                        <format attr='background-color' value='#ffffff' />
+                      </zone-style>
+                    </zone>
+                    <zone h='9518' id='7' name='Card2 (2)' w='22002' x='44834' y='8813'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='1' />
+                        <format attr='margin' value='4' />
+                        <format attr='background-color' value='#ffffff' />
+                      </zone-style>
+                    </zone>
+                    <zone h='41537' id='8' name='Line1' w='42425' x='10139' y='18331'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='1' />
+                        <format attr='margin' value='4' />
+                        <format attr='background-color' value='#ffffff' />
+                      </zone-style>
+                    </zone>
+                    <zone h='7873' id='9' type-v2='text' w='89378' x='10139' y='940'>
+                      <formatted-text>
+                        <run fontalignment='1' fontsize='15'>Dashboard Train</run>
+                      </formatted-text>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='1' />
+                        <format attr='margin' value='4' />
+                        <format attr='background-color' value='#ffffff' />
+                      </zone-style>
+                    </zone>
+                    <zone h='39192' id='10' name='Line1 (2)' w='42425' x='10139' y='59868'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='1' />
+                        <format attr='margin' value='4' />
+                        <format attr='background-color' value='#ffffff' />
+                      </zone-style>
+                    </zone>
+                    <zone h='41537' id='14' name='Line1 (3)' w='46953' x='52564' y='18331'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='1' />
+                        <format attr='margin' value='4' />
+                        <format attr='background-color' value='#ffffff' />
+                      </zone-style>
+                    </zone>
+                    <zone h='39192' id='15' name='Line1 (4)' w='46953' x='52564' y='59868'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='1' />
+                        <format attr='margin' value='4' />
+                        <format attr='background-color' value='#ffffff' />
+                      </zone-style>
+                    </zone>
+                    <zone h='9518' id='16' name='Card2 (4)' w='18136' x='66836' y='8813'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='1' />
+                        <format attr='margin' value='4' />
+                        <format attr='background-color' value='#ffffff' />
+                      </zone-style>
+                    </zone>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='background-color' value='#f7f4ed' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='82021' id='24' param='vert' type-v2='layout-flow' w='9656' x='483' y='17039'>
+            <zone fixed-size='335' h='40305' id='23' is-fixed='true' name='Line1' param='[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]' type-v2='filter' values='database' w='9656' x='483' y='17039'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='background-color' value='#f7f4ed' />
+            </zone-style>
+          </zone>
+          <zone h='16099' id='25' name='Line1' param='[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]' type-v2='filter' values='database' w='9656' x='483' y='940'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='4' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1750' minheight='1750' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='33' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98120' id='32' param='vert' type-v2='layout-flow' w='99034' x='483' y='940'>
+                <zone h='7873' id='9' type-v2='text' w='89378' x='10139' y='940'>
+                  <formatted-text>
+                    <run fontalignment='1' fontsize='15'>Dashboard Train</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='66' h='9518' id='3' is-fixed='true' name='Card1' w='17153' x='10139' y='8813'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='66' h='9518' id='6' is-fixed='true' name='Card2' w='17542' x='27292' y='8813'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='66' h='9518' id='7' is-fixed='true' name='Card2 (2)' w='22002' x='44834' y='8813'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='66' h='9518' id='16' is-fixed='true' name='Card2 (4)' w='18136' x='66836' y='8813'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='66' h='9518' id='5' is-fixed='true' name='Card2 (3)' w='14545' x='84972' y='8813'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='335' h='40305' id='23' mode='checkdropdown' name='Line1' param='[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]' type-v2='filter' values='database' w='9656' x='483' y='17039'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone h='16099' id='25' mode='checkdropdown' name='Line1' param='[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]' type-v2='filter' values='database' w='9656' x='483' y='940'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='41537' id='8' is-fixed='true' name='Line1' w='42425' x='10139' y='18331'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='41537' id='14' is-fixed='true' name='Line1 (3)' w='46953' x='52564' y='18331'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39192' id='10' is-fixed='true' name='Line1 (2)' w='42425' x='10139' y='59868'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39192' id='15' is-fixed='true' name='Line1 (4)' w='46953' x='52564' y='59868'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{D29F1E51-78D8-4094-89C3-C4F3F7F04AF2}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Card1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:bookingID:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{6E525316-E927-45B8-B7A9-B7936171B42A}' />
+    </window>
+    <window class='worksheet' name='Card2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:bookingID:ok]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:meal:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{06245FB4-33F9-4057-8029-26A7447E6FAB}' />
+    </window>
+    <window class='worksheet' name='Card2 (2)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:bookingID:ok]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:meal:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{C8DBCAC5-2D88-4E53-9D38-3BEEA4B70486}' />
+    </window>
+    <window class='worksheet' name='Card2 (3)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:bookingID:ok]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:meal:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{74D9D93D-A0F1-4033-9AB1-B430D883E194}' />
+    </window>
+    <window class='worksheet' name='Card2 (4)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:bookingID:ok]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:meal:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{61E70D83-6742-4CB3-902E-D8055E0F4016}' />
+    </window>
+    <window class='worksheet' name='Line1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[mn:reservation_status_date:ok]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:bookingID:ok]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[tmn:reservation_status_date:qk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{0A7E63B8-E32E-4823-8DBC-0EAEAE40CDF2}' />
+    </window>
+    <window class='worksheet' name='Line1 (2)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:bookingID:ok]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:reservation_status:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:reserved_room_type:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[tmn:reservation_status_date:qk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{C440BB0E-4D71-430B-B935-ECD1A25C51DF}' />
+    </window>
+    <window class='worksheet' name='Line1 (3)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:bookingID:ok]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:customer_type:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:deposit_type:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:distribution_channel:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:hotel:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:meal:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:reservation_status:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:reserved_room_type:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[tmn:reservation_status_date:qk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{D23694BF-453C-44EB-A72A-1FE991FFB388}' />
+    </window>
+    <window class='worksheet' name='Line1 (4)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:assigned_room_type:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:bookingID:ok]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:customer_type:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:deposit_type:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:distribution_channel:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:hotel:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:market_segment:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:meal:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:reservation_status:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[none:reserved_room_type:nk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[tmn:reservation_status_date:qk]</field>
+            <field>[federated.0y00oo51wmb3ax11k9hxu01896ir].[yr:reservation_status_date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{E5CB3522-40DE-44A5-8973-947C417CB0EC}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Card1'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Card2'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Card2 (2)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Card2 (3)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Card2 (4)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Line1'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Line1 (2)' />
+        <viewpoint name='Line1 (3)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Line1 (4)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{609321AC-ED7F-4716-A7B2-30A610FC3FAE}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Card1' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAACjElEQVR4nO3YzWmqARBA0YkEU4EgWoT9t+EqJWQVQhR/EPxeFY+A95wKZnOZYd6WZVkG
+      olZ/PQD8JQGQ9v7XA8D/dr/f53g8zm63m9/f37nf73M4HOZ2u9kAvL7v7++Zmfn6+prtdjun
+      02mez+es12sB8PrO5/Nst9t5PB7z8fExq9VqbrfbXC6XefMF4tVdr9f5/PyczWYzPz8/syzL
+      7Pf7eTweAqDNCUSaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECa
+      AEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmA
+      NAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgT
+      AGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQ
+      JgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkC
+      IE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDS
+      BECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0A
+      pAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECa
+      AEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmA
+      NAGQJgDS/gH0FEK9TxWhkAAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Card2' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAACiUlEQVR4nO3YsW2iYRBF0fFqcQIkBISugP6LIXTq0EjwSzbfVrGy5HtOBZNc6Wle1lpr
+      IOrPTx8AP0kApP396QPgf7vdbnO9Xud8Ps/j8ZjH4zGXy2U+Pz8FwO+33+/ndDrNx8fHrLXm
+      9fV1tm2bw+FgAvH7PZ/POR6Pc7/fZ601a635/v6eGROIgNvtNu/v7/P29jZfX1+zbdts2za7
+      3W5evEEpM4FIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBp
+      AiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA
+      0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBN
+      AKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRA
+      mgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJ
+      gDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBI
+      EwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQB
+      kCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBp
+      AiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA
+      0gRA2j+X4T84kYBdJQAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Card2 (2)' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAACnUlEQVR4nO3YsU0jARBA0eGEhCxTAhk10H8Jm7gCy7YEiISAwKDdC66GE5L/exVMMD+Y
+      udu2bRuI+vPbA8BvEgBpAuCmXa/XWZZlZmYOh8Mcj8fZtm2WZZl1XQXAbbter/P19TXrus7r
+      6+vs9/s5n89zOp1mXde5/+0B4X96fHyc+/t/a/7y8jLLsszDw8N8f3/P5+enALht7+/v8/Pz
+      M5fLZT4+Pubp6Wmen5/n7e1tdrvd3HmDUuYGIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmA
+      NAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgT
+      AGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQ
+      JgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkC
+      IE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDS
+      BECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0A
+      pAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECa
+      AEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmA
+      NAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgT
+      AGkCIE0ApAmANAGQJgDSBECaAEgTAGl/AX5cSDMcLlxhAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Card2 (3)' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAACWklEQVR4nO3XsY3CABBFweV0ckpI/y2ZwCkSIQUgAtvXxRG8mQp+8rTay3me50DUz7cH
+      wDcJgLTfbw+A/3Qcx6zrOrfbbfZ9dwFoeT6f836/Z1mWud/vc/EEU/J4POY4jnm9XvP5fARA
+      y77vs23bXK/XmRkB0OYHIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgT
+      AGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQ
+      JgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkC
+      IE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDS
+      BECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0A
+      pAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECa
+      AEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmA
+      NAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgT
+      AGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQ
+      JgDSBECaAEgTAGl/G2EzI+IG8DYAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Card2 (4)' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAACcklEQVR4nO3YoY1CARBF0VlwsAlY+i8H8QUKSkCigBD+lrHinlPBmJu8zM+6rutA1Oa/
+      D4D/JADSBEDCuq6zLMvcbreZmXk+n3M+nwVAw/v9nsfjMff7fWZmlmWZ399fAdDwer3mcDjM
+      ZrOZz+cz2+12TqfT/PgCUfD9fudyucxut5vj8Tj7/X6u16sAaDOBSBMAaQIgTQCkCYA0AZAm
+      ANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIg
+      TQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIE
+      QJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCk
+      CYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoA
+      SBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0
+      AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMA
+      aQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAm
+      ANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIg
+      TQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQNofvSo0meK1MMwAAAAASUVORK5C
+      YII=
+    </thumbnail>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      TkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Line1' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Line1 (2)' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Line1 (3)' width='192'>
+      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
+      L6C4Q18jAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Line1 (4)' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
